@@ -12,6 +12,15 @@ An **Activity Type** is a tag used for classifying [Activities](https://github.c
 * Mindfulness
 * (Others to be defined)
 
+##Activity Units
+Activity Units give context to the `Quantity` to be performed on a [Habit Plan](https://github.com/Solutionhead/hfw/wiki/Glossary#habit-plan). Values include:
+
+* Reps
+* Breaths
+* Miles
+* Minutes
+* (Others to be defined)
+
 ##Fréq Score
 To be defined.
 
@@ -38,5 +47,3 @@ Categorization used for obtaining balanced wellness. Values include:
 * Fitness (20%)
 * Nutrition (30%)
 * Mindfulness (50%)
-
-##Activity Units
