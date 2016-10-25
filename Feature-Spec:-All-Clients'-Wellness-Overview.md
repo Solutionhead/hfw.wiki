@@ -13,6 +13,7 @@ Coaches will be able to view a quick summary of all their clients' wellness duri
 - [ ] Enable navigation by [week](https://github.com/Solutionhead/hfw/wiki/Glossary#week)
 - [ ] Enable list to be sorted by any of the above columns
 - [ ] Default sort by (?)
+- [ ] Client links to [Client Activity by Day](https://github.com/Solutionhead/hfw/wiki/Client-Activity-by-Day) view
 
 ##Dependencies
 * [Wellness Log](https://github.com/Solutionhead/hfw/wiki/Feature-Spec:-Wellness-Log)
