@@ -1,5 +1,5 @@
-[Project Specification](https://github.com/Solutionhead/hfw/wiki)
-
+[Project Specification](https://github.com/Solutionhead/hfw/wiki)  
+[Glossary](https://github.com/Solutionhead/hfw/wiki/Glossary)  
 Features
 * Client Features
     * [Wellness Log](https://github.com/Solutionhead/hfw/wiki/Feature-Spec:-Wellness-Log)
