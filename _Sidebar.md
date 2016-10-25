@@ -10,5 +10,5 @@ Features
     * [Client Habit Planner](https://github.com/Solutionhead/hfw/wiki/Feature-Spec%3A-Client-Habit-Planner)
     * [All Clients' Wellness Overview](https://github.com/Solutionhead/hfw/wiki/Feature-Spec%3A-All-Clients%27-Wellness-Overview)
     * [Client Activity By Day](https://github.com/Solutionhead/hfw/wiki/Feature-Spec%3A-Client-Activity-by-Day)
+* Administrator Features
     * [Manage activities](https://github.com/Solutionhead/hfw/wiki/Feature-Spec:-Manage-Activies)
-    * Manage activity units
