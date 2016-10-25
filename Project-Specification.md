@@ -10,3 +10,17 @@ The initial goal of the application is to systemize the functionality of the pro
 * **Customized Plans** - Each user will have a plan which has been created by HFW in order to achieve the client's specific goals. Plans will be easily modifiable by the coach in response to the client's progress (or lack thereof).
 * **Automated Reporting** - Currently, Siddeeq sends a weekly email update showing the activity of all clients for the week. In order to produce this email report, Siddeeq must total all activities (by category) across each of his clients' individual Google Sheets and manually add them into his email. Using the system's database in conjunction with Mail Chimp, we can greatly automate this process so the only manual aspect remaining for Siddeeq would be writing the email body. This not only saves time but also makes the email a consistent and reliable form of feedback for the clients of HFW.
 * **Real-time Data** - Storing data in Google Sheets means, when Siddeeq to check up on his clients, he must first compile the results from their logs. This makes it very impractical for him to check in with any sort of regularity. By providing real-time views of the data both coach and client will be able to be more proactive in their response.
+
+## Features
+### Client Features
+* [Wellness Log](https://github.com/Solutionhead/hfw/wiki/Feature-Spec:-Wellness-Log)
+* Personal Charts
+* Group Comparison Charts
+
+### Coach Features
+* Add clients / create membership
+* Client Activity Planner
+* Review client activities
+
+### Admin Features
+* Manage activities
