@@ -16,6 +16,7 @@ The **Client Activity by Day** view shows details the details of activities for 
 
 ##Requirements
 - [ ] Enable date to be changed causing data to be requeried
+- [ ] Show count of activities completed / goal for each [Wellness Area](https://github.com/Solutionhead/hfw/wiki/Glossary#wellness-area) grouping.
 
 ##Dependencies
 * [Wellness Log](https://github.com/Solutionhead/hfw/wiki/Feature-Spec:-Wellness-Log)
