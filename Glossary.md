@@ -1,4 +1,6 @@
-#Glossary of Terms
+The following describe the language to be used in creating and describing the application. This helps eliminate confusion by keeping a common language for discussing and coding the app.
+
+> Siddeeq: If you use any different terms from what is listed here, please make a note of our invalid term so we can match.
 
 ##Activity
 An **Activity** is the actual task or objective assigned to the client. For example, `Push-ups`, `Walk/Jog`, `Meditation`, and `Eat no sugar` are all activities. Activities are [defined](https://github.com/Solutionhead/hfw/wiki/Feature-Spec:-Manage-Activies) by the HFW administrator. Activities consist of a `Name` and refer to a [Wellness Area](https://github.com/Solutionhead/hfw/wiki/Glossary#wellness-area) and [Activity Type](https://github.com/Solutionhead/hfw/wiki/Glossary#activity-type).
