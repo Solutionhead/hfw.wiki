@@ -7,12 +7,13 @@ Coaches will be able to view a quick summary of all their clients' wellness duri
 * Percent of activities completed for the specified date range `(number complete / target goal)`
 * [Fréq Score](https://github.com/Solutionhead/hfw/wiki/Glossary#fr%C3%A9q-score)
 * Progress bar indicating % completed (possibly with different colors representing the different [Wellness Areas](https://github.com/Solutionhead/hfw/wiki/Glossary#wellness-area)
+* Rank within group `(Siddeeq: How are we determining Rank? Total completed for week? Last 7 days? Last 30 days? Other?)`
 
 ##Requirements
 - [ ] Default date range selection to the current [week](https://github.com/Solutionhead/hfw/wiki/Glossary#week)
 - [ ] Enable navigation by [week](https://github.com/Solutionhead/hfw/wiki/Glossary#week)
 - [ ] Enable list to be sorted by any of the above columns
-- [ ] Default sort by (?)
+- [ ] Default sort by Rank in ascending order
 - [ ] Client links to [Client Activity by Day](https://github.com/Solutionhead/hfw/wiki/Client-Activity-by-Day) view
 
 ##Dependencies
