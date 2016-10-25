@@ -9,6 +9,5 @@ Version 1
 * Client Features
     * [Dashboard](https://github.com/Solutionhead/hfw/wiki/Feature-Spec:-Client-Dashboard)
     * [Wellness Log](https://github.com/Solutionhead/hfw/wiki/Feature-Spec:-Wellness-Log)
-
 * Administrator Features
     * [Manage activities](https://github.com/Solutionhead/hfw/wiki/Feature-Spec:-Manage-Activies)
