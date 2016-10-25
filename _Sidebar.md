@@ -1,4 +1,4 @@
-[Project Specification](https://github.com/Solutionhead/hfw/wiki/Project-Specification)
+[Project Specification](https://github.com/Solutionhead/hfw/wiki)
 
 Features
 * Client Features
