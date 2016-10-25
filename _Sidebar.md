@@ -7,6 +7,7 @@ Features
     * Group Comparison Charts
 * Coach Features
     * Add clients / create membership
-    * Client Activity Planner
+    * [Client Habit Planner](https://github.com/Solutionhead/hfw/wiki/Feature-Spec:-Client-Habit-Planner)
     * Review client activities
     * Manage activities
+    * Manage activity units
