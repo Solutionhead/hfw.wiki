@@ -6,12 +6,9 @@ The **Client Activity by Day** view shows details the details of activities for 
     * Count of activities completed today
     * Count of activities completed this week `(Siddeeq: should this be from Monday-today or for last 7 days?)`
     * Progress bar indicating percent complete with different colors representing the different [wellness Areas](https://github.com/Solutionhead/hfw/wiki/Glossary#welness-area]
-    * Client's [Habit Plan](https://github.com/Solutionhead/hfw/wiki/Glossary#habit-plan) listed out, grouped by [Wellness Area](https://github.com/Solutionhead/hfw/wiki/Glossary#wellness-area)
     * Client's [Fréq Score](https://github.com/Solutionhead/hfw/wiki/Glossary#fr%C3%A9q-score)
-    * Client's rank within group for week based on total activities completed.
-* Details of selected day - the following items are dependent on the selected date
-    * List of all activities completed on day
-    * Total number of activities completed on day
+    * Client's [Habit Plan](https://github.com/Solutionhead/hfw/wiki/Glossary#habit-plan) listed out, grouped by [Wellness Area](https://github.com/Solutionhead/hfw/wiki/Glossary#wellness-area)
+        * Activities completed by day (selectable date range)
 
 ##Requirements
 - [ ] Enable date to be changed causing data to be requeried
