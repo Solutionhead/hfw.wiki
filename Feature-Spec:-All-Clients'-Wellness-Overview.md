@@ -2,12 +2,15 @@
 Coaches will be able to view a quick summary of all their clients' wellness during a given date range. The coach will see, for each of their clients:
 
 * Client Name
-* Number of activities completed for today (if today is within the specified range?)
-* Number of activities completed for the specified date range
-* Percent of activities completed for the specified date range `(number complete / target goal)`
+* Number of point completed for today (if today is within the specified range?)
+* Number of points completed for the specified date range
+* Percent of points completed for the specified date range `(number complete / target goal)`
 * [Fréq Score](https://github.com/Solutionhead/hfw/wiki/Glossary#fr%C3%A9q-score)
 * Progress bar indicating % completed (possibly with different colors representing the different [Wellness Areas](https://github.com/Solutionhead/hfw/wiki/Glossary#wellness-area)
-* Rank within group `(Siddeeq: How are we determining Rank? Total completed for week? Last 7 days? Last 30 days? Other?)`
+* Rank within group
+    * Total Points (Freq Score) for the specified date range.
+
+> Clean slate: start fresh with Monday
 
 ##Requirements
 - [ ] Default date range selection to the current [week](https://github.com/Solutionhead/hfw/wiki/Glossary#week)
